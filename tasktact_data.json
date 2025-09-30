@@ -1,0 +1,15 @@
+{
+  "tasks": [
+    {
+      "id": "893a6c02",
+      "title": "buy dress",
+      "description": "tshirt",
+      "category": "general",
+      "due_date": "2025-06-30",
+      "priority": "Low",
+      "status": "Pending",
+      "created_at": "2025-09-29T18:42:33",
+      "updated_at": "2025-09-29T18:42:33"
+    }
+  ]
+}
